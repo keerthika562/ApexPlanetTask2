@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2 | Intermediate HTML, CSS & JavaScript</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h2 class="logo">Task-2</h2>
+
+            <ul class="nav-menu">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+                <li><a href="#todo">To-Do</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Hero -->
+
+    <section class="hero" id="home">
+
+        <h1>Intermediate HTML, CSS & JavaScript</h1>
+
+        <p>
+            Responsive Contact Form with JavaScript Validation
+            and Dynamic To-Do List
+        </p>
+
+        <a href="#contact" class="btn">
+            Explore
+        </a>
+
+    </section>
+
+    <!-- Main Content -->
+
+    <main class="container">
+
+        <!-- Contact Form -->
+
+        <section class="card" id="contact">
+
+            <h2>Contact Form</h2>
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Full Name">
+
+                <small id="nameError" class="error"></small>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address">
+
+                <small id="emailError" class="error"></small>
+
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="Your Message"></textarea>
+
+                <small id="messageError" class="error"></small>
+
+                <button type="submit">
+
+                    Submit
+
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- To Do -->
+
+        <section class="card" id="todo">
+
+            <h2>To-Do List</h2>
+
+            <div class="todo-box">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Add New Task">
+
+                <button id="addTask">
+
+                    Add
+
+                </button>
+
+            </div>
+
+            <ul id="taskList">
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Keerthi | ApexPlanet Internship Task-2
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
